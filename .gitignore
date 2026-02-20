@@ -10,3 +10,4 @@ env/
 
 # Large datasets (GitHub limit 100 MB; keep locally or use Git LFS)
 Theory/datasets/
+Theory/datasets.zip
