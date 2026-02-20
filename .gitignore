@@ -1,0 +1,12 @@
+# Environment variables (secrets)
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Large datasets (GitHub limit 100 MB; keep locally or use Git LFS)
+Theory/datasets/
